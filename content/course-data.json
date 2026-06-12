@@ -1,0 +1,269 @@
+{
+  "course": {
+    "title": "CRM Mastery: Strategy, Software & Execution",
+    "subtitle": "A complete practitioner-grade course on Customer Relationship Management",
+    "totalHours": "16-18",
+    "audience": "Product managers, sales & marketing professionals, founders, and operations teams",
+    "prerequisites": "None"
+  },
+  "modules": [
+    {
+      "id": 1,
+      "slug": "crm-fundamentals",
+      "title": "CRM Fundamentals: Why Relationships Are a System",
+      "estimatedHours": 2.5,
+      "contentFile": "course-content/module-1-crm-fundamentals.md",
+      "objectives": [
+        "Explain the psychology behind customer relationships and why trust, consistency, and personalization drive purchasing behavior",
+        "Map the full customer lifecycle and identify which interventions matter at each stage",
+        "Quantify the business value of a CRM using retention economics"
+      ],
+      "sections": [
+        "What CRM Actually Means: The Strategy vs. the Software",
+        "The Psychology of Customer Relationships",
+        "The Customer Lifecycle",
+        "Why Spreadsheets Break: The Tipping Point",
+        "The Single Source of Truth"
+      ],
+      "exercise": {
+        "title": "Lifecycle Mapping: PayFlow",
+        "type": "case-study",
+        "deliverable": "One-page table: Churn Point | Data Signal | Intervention | Owner"
+      },
+      "quiz": [
+        {
+          "question": "A company has excellent products but customers complain that 'the left hand doesn't know what the right hand is doing' across support and sales. Which CRM concept directly addresses this, and why?",
+          "answer": "The single source of truth. The complaint describes data fragmentation — interactions scattered across people and tools. One customer record holding every interaction, visible to every team, makes the company behave like one coherent entity."
+        },
+        {
+          "question": "Why is retention generally more profitable than acquisition? Cite at least two economic reasons.",
+          "answer": "(a) Acquiring a new customer typically costs 5-7x more than keeping one; (b) existing customers buy at far higher rates (~60-70% vs 5-20% for prospects) and increase spend over time; (c) retained customers cost less to serve and generate referrals (Bain: 5% retention lift = 25-95% profit lift)."
+        },
+        {
+          "question": "What is a 'leading indicator of churn'? Give one example for a subscription software business and one for a retail business.",
+          "answer": "A measurable behavior that precedes cancellation, giving time to intervene. SaaS: sustained drop in weekly logins or key-feature usage. Retail: purchase interval stretching well beyond the customer's historical rhythm."
+        }
+      ],
+      "takeawayTask": "Document where customer data currently lives, one regularly broken promise, and the lifecycle stage leaking the most value for a business you know."
+    },
+    {
+      "id": 2,
+      "slug": "strategy-and-processes",
+      "title": "CRM Strategy & Core Processes",
+      "estimatedHours": 3,
+      "contentFile": "course-content/module-2-strategy-and-processes.md",
+      "objectives": [
+        "Design a lead scoring model combining demographic fit and behavioral engagement signals",
+        "Build a multi-stage sales pipeline with clear entry/exit criteria for each stage",
+        "Construct a marketing automation workflow and a customer service ticketing/escalation process from scratch"
+      ],
+      "sections": [
+        "The Lead Lifecycle: A Shared Vocabulary",
+        "Lead Scoring",
+        "Sales Pipeline Architecture",
+        "Marketing Automation Workflows",
+        "Customer Service Ticketing"
+      ],
+      "exercise": {
+        "title": "Build a Lead Scoring Model (Stackpay)",
+        "type": "build",
+        "deliverable": "100-point rubric: 5 fit attributes + 5 behaviors, two negative scores, MQL threshold, decay rule, stress-tested against 3 fictional leads"
+      },
+      "quiz": [
+        {
+          "question": "What is the difference between an MQL and an SQL, and why does a fuzzy handoff between them damage both marketing and sales?",
+          "answer": "An MQL meets marketing's agreed fit-and-behavior criteria; an SQL is a lead sales has vetted and accepted for active pursuit. A fuzzy handoff lets marketing optimize for volume that sales discards: metrics inflate, sales wastes time and loses trust in the lead source, real buyers sit uncontacted."
+        },
+        {
+          "question": "Name the three primitives of every marketing automation workflow and give a concrete example of each for an abandoned-cart scenario.",
+          "answer": "Trigger (cart abandoned — checkout not completed within 60 min), Condition (has the customer purchased since? exit if yes; is cart value above threshold? branch), Action (wait 1 hour, send reminder; wait 24-48 hours, send incentive; update property; exit on purchase)."
+        },
+        {
+          "question": "A pipeline shows healthy deal counts but deals sit in 'Proposal' for an average of 45 days versus 12 days historically. What metric has degraded, and what would you investigate first?",
+          "answer": "Pipeline velocity. Investigate what changed at the Proposal stage: pricing/proposal content, buyer-side approval bottlenecks, internal discount-authority delays, a new competitor lengthening evaluations — and whether reps are parking unqualified deals there to avoid marking them lost."
+        }
+      ],
+      "takeawayTask": "Sketch the business's pipeline (4-6 stages with verifiable exit criteria) and fully specify its single highest-value automation workflow."
+    },
+    {
+      "id": 3,
+      "slug": "software-landscape",
+      "title": "The CRM Software Landscape",
+      "estimatedHours": 3.5,
+      "contentFile": "course-content/module-3-software-landscape.md",
+      "objectives": [
+        "Compare the five major CRM platforms across pricing philosophy, complexity, and ideal company profile",
+        "Identify which platform category fits a given business scenario",
+        "Evaluate niche and emerging players and know when they beat the incumbents"
+      ],
+      "sections": [
+        "How to Think About the Market: Five Archetypes",
+        "Salesforce — The Enterprise Standard",
+        "HubSpot — The All-in-One Inbound Platform",
+        "Zoho CRM — The Value Play",
+        "Microsoft Dynamics 365 — The Ecosystem Native",
+        "Zendesk — The Service-First CRM",
+        "Niche and Emerging Players",
+        "Pricing Models Decoded — and the Hidden Costs"
+      ],
+      "exercise": {
+        "title": "Platform Selection Case Study",
+        "type": "case-study",
+        "deliverable": "One recommendation paragraph + one explicit rejection per company (5-person agency, 60-person fintech, 1000-seat insurer)"
+      },
+      "quiz": [
+        {
+          "question": "A company says: 'We want maximum customization and have a dedicated CRM admin.' Which archetype fits, and what is the principal risk they are accepting?",
+          "answer": "The enterprise suite archetype (Salesforce). The risk is complexity cost: high TCO, dependence on admin/partner expertise, and an empty-warehouse experience if processes aren't designed before configuration."
+        },
+        {
+          "question": "Why might contact-based pricing make poor data hygiene literally expensive?",
+          "answer": "Platforms like HubSpot Marketing charge by database size, so duplicates, dead records, and unconsented imports directly increase the monthly bill — a dirty list is a recurring cost, not just a reporting problem."
+        },
+        {
+          "question": "Under what two or three conditions does an open-source CRM beat all commercial options?",
+          "answer": "Strict data-sovereignty/self-hosting requirements, zero licensing budget combined with available technical skill, and a need for total control over code and data — accepting that hosting, security, and maintenance become your responsibility."
+        }
+      ],
+      "takeawayTask": "Shortlist two platforms, run both free trials with 10 real contacts and one deal/ticket each, and note which one you instinctively return to by day three."
+    },
+    {
+      "id": 4,
+      "slug": "data-and-analytics",
+      "title": "Data & Analytics: Running CRM on Truth",
+      "estimatedHours": 3,
+      "contentFile": "course-content/module-4-data-and-analytics.md",
+      "objectives": [
+        "Establish data hygiene practices: deduplication, validation, standardization, and ownership",
+        "Build dashboards tracking the KPIs that matter — CAC, CLV, churn, pipeline velocity, NRR — and interpret them correctly",
+        "Apply privacy compliance principles (GDPR, NDPR, CCPA) to CRM data collection, storage, and consent"
+      ],
+      "sections": [
+        "Data Hygiene: Garbage In, Garbage Everywhere",
+        "Data Governance: Who Owns What",
+        "The KPIs That Matter (CAC, CLV, CLV:CAC, Churn, NRR, Pipeline Coverage)",
+        "Building Dashboards That Drive Decisions",
+        "Privacy & Compliance (GDPR, NDPR, CCPA)"
+      ],
+      "formulas": [
+        {"name": "CAC", "formula": "Total Sales & Marketing Spend ÷ New Customers Acquired (same period)"},
+        {"name": "CLV", "formula": "Avg Revenue per Customer per Period × Gross Margin % × Avg Lifespan (periods)"},
+        {"name": "Lifespan (subscription)", "formula": "1 ÷ churn rate"},
+        {"name": "NRR", "formula": "(Starting recurring revenue + expansion − churn − downgrades) ÷ starting revenue"},
+        {"name": "Pipeline velocity", "formula": "(deals × avg deal size × win rate) ÷ sales cycle length"}
+      ],
+      "exercise": {
+        "title": "KPI Calculation Workshop",
+        "type": "calculation",
+        "given": "Spend ₦4.5M/mo; 90 new customers/mo; ₦25,000 avg revenue/customer/mo; 70% gross margin; 5% monthly churn",
+        "solution": "CAC = ₦50,000; lifespan ≈ 20 months; CLV = ₦350,000; CLV:CAC = 7:1; payback ≈ 2.9 months. Diagnosis: excellent unit economics, likely under-investing in acquisition."
+      },
+      "quiz": [
+        {
+          "question": "Why should any field you intend to report on be a picklist rather than free text? What goes wrong otherwise?",
+          "answer": "Free text fragments one category into many spellings (Fintech / FinTech / fin-tech), so filters, reports, and automations silently miss records. Picklists guarantee one reportable value set."
+        },
+        {
+          "question": "A SaaS company has NRR of 115% and customer churn of 8% annually. Explain how both can be true simultaneously, and what it tells you about the business.",
+          "answer": "Expansion revenue from remaining customers (upgrades, added seats) more than offsets revenue lost to churn, so the existing base grows even while some customers leave — the signature of an expandable product with deepening account usage."
+        },
+        {
+          "question": "Under GDPR/NDPR-style rules, what must be true of a marketing-consent checkbox, and what two things must your CRM do after consent is given?",
+          "answer": "The checkbox must be specific, unticked by default, and freely given. Afterwards the CRM must (a) store the consent record/legal basis with a timestamp, and (b) honor withdrawal — suppress contact on opt-out and execute access/erasure requests within statutory deadlines."
+        }
+      ],
+      "takeawayTask": "Compute (or estimate) CAC and CLV for your business, then sketch its 6-tile Monday dashboard, marking each tile leading or lagging."
+    },
+    {
+      "id": 5,
+      "slug": "implementation-adoption",
+      "title": "Implementation & Adoption: Where CRMs Live or Die",
+      "estimatedHours": 3,
+      "contentFile": "course-content/module-5-implementation-adoption.md",
+      "objectives": [
+        "Run a structured CRM evaluation: requirements, shortlisting, demos, trials, and negotiation",
+        "Plan a data migration that preserves integrity — mapping, cleansing, validation, rollback",
+        "Design an adoption program that prevents the #1 cause of CRM failure: nobody using it"
+      ],
+      "sections": [
+        "The Evaluation Process: Requirements Before Demos",
+        "Total Cost of Ownership (TCO)",
+        "Data Migration: Moving House Without Breaking the Furniture",
+        "Integration Architecture",
+        "The Adoption Problem — and How to Solve It"
+      ],
+      "exercise": {
+        "title": "Migration & Adoption Plan (40-person company → HubSpot)",
+        "type": "plan",
+        "deliverable": "One-page 6-week plan: cleanup tasks, field mapping, sandbox checks, pilot team, training, cutover, day-30 adoption scorecard with targets"
+      },
+      "quiz": [
+        {
+          "question": "Why should vendor demos be scripted by the buyer, and what goes wrong when they aren't?",
+          "answer": "Unscripted demos showcase the vendor's strongest choreography, not your workflow; buyers select the best presentation rather than the best fit and discover gaps after signing. Scripting your scenarios forces a like-for-like test while you still have negotiating leverage."
+        },
+        {
+          "question": "What is the 'never migrate dirt' principle, and name three specific cleansing actions taken before import.",
+          "answer": "Never import poor-quality data into the new system — migration is the cheapest moment to clean. Actions: deduplicate by email/phone match; standardize formats into picklists; archive records with 2+ years of inactivity and no consent basis; fix or flag missing critical fields; verify relationship integrity."
+        },
+        {
+          "question": "Explain the 'value asymmetry' behind poor CRM adoption and give two playbook moves that directly correct it.",
+          "answer": "Front-line users bear the data-entry cost while managers reap the reporting benefit, so rational users under-invest. Corrections: automate the entry itself (email/call auto-logging, minimal required fields) and return value to users (scoring that prioritizes their day, reminders that rescue deals) — plus recognizing quota/commission only from CRM data."
+        }
+      ],
+      "takeawayTask": "Draft the requirements matrix (max 10 must-haves + 10 scored nice-to-haves) and write the one-sentence leadership announcement that makes adoption non-optional."
+    },
+    {
+      "id": 6,
+      "slug": "future-of-crm",
+      "title": "The Future of CRM: AI, Prediction & Omnichannel",
+      "estimatedHours": 2.5,
+      "contentFile": "course-content/module-6-future-of-crm.md",
+      "objectives": [
+        "Explain how AI is embedded in modern CRMs for scoring, forecasting, content generation, and autonomous agents",
+        "Apply predictive analytics concepts — churn prediction, next-best-action, propensity modeling — to real business decisions",
+        "Design an omnichannel strategy that unifies email, WhatsApp, social, web chat, and voice into a single customer view"
+      ],
+      "sections": [
+        "AI in CRM Today: From Assistant to Agent",
+        "Predictive Analytics: Deciding with the Future in View",
+        "Omnichannel: One Conversation, Many Doors",
+        "Ethics and the Limits of Automation",
+        "What's Next"
+      ],
+      "exercise": {
+        "title": "AI Opportunity Audit (Karra Home)",
+        "type": "audit",
+        "deliverable": "Five AI touchpoints plotted on impact-vs-difficulty 2x2, top two picks, one ethical risk + mitigation per touchpoint"
+      },
+      "quiz": [
+        {
+          "question": "Distinguish analytical, generative, and agentic AI in CRM, with one example of each.",
+          "answer": "Analytical AI predicts from historical data (deal-win probability score). Generative AI produces content (drafting a follow-up email, summarizing a 40-message ticket thread). Agentic AI takes actions within guardrails (an agent that resolves a 'where is my order' ticket end to end)."
+        },
+        {
+          "question": "What is the difference between multichannel and omnichannel, and what technical problem must be solved to achieve the latter?",
+          "answer": "Multichannel = present on many channels, each a silo; omnichannel = all channels feed one continuous conversation on one customer record. The technical problem is identity resolution — matching phone, email, and social identifiers to a single profile."
+        },
+        {
+          "question": "Give two reasons a churn-prediction model can be accurate and still produce zero business value.",
+          "answer": "(a) No owned intervention: risk scores rank nobody's to-do list, so predictions trigger no action; (b) no viable lever: the company lacks an offer, capacity, or process that changes the outcome, or predictions arrive after the leave decision is irreversible."
+        }
+      ],
+      "takeawayTask": "Write a half-page AI readiness memo: best impact-to-difficulty AI capability today, its data-quality precondition, and the guardrail required before going live."
+    }
+  ],
+  "capstone": {
+    "title": "A Complete CRM Strategy Document",
+    "estimatedHours": 2,
+    "components": [
+      "Business & lifecycle brief (Module 1)",
+      "Process design: scoring rubric, pipeline, one full workflow (Module 2)",
+      "Platform recommendation with defended rejection (Module 3)",
+      "Measurement plan: CAC/CLV, 6-tile dashboard, privacy notes (Module 4)",
+      "90-day implementation plan with adoption scorecard (Module 5)",
+      "One AI use case with precondition and guardrail (Module 6)"
+    ],
+    "format": "4-8 pages, written for leadership budget approval"
+  }
+}
